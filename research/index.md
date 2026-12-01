@@ -17,7 +17,7 @@ Our research investigates how aging, chronic inflammation, and the bone marrow m
     <img src="{{ '/images/research/lab-tubes.jpg' | relative_url }}" alt="Laboratory glass tubes filled with colored solutions">
     <h3>Basic Science</h3>
     <p>We investigate how aging and chronic inflammation alter hematopoietic stem cells and the bone marrow niche. Our work explores the cellular interactions and signaling mechanisms that support malignant transformation and blood cancer progression.</p>
-    <a href="{{ '/discoveries/' | relative_url }}">Explore our discoveries</a>
+    <a href="{{ '/research/' | relative_url }}">Explore our publications</a>
   </article>
   <article class="home-research-card research-area-schematic">
     <img src="{{ '/images/research/data-screens.jpg' | relative_url }}" alt="Computer monitors displaying charts and data">

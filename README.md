@@ -16,7 +16,6 @@ Open the folder below, then open **index.md** to edit the page text. On GitHub, 
 | About → Our Team — featured PI, team order, alumni section | [our-team/index.md](our-team/index.md) |
 | About → Collaborators | [collaborators/index.md](collaborators/index.md) |
 | About → Opportunities | [opportunities/index.md](opportunities/index.md) |
-| Discoveries | [discoveries/index.md](discoveries/index.md) |
 | Publications — Highlights and publication list | [publications/index.md](publications/index.md) |
 | News — Highlights and photo slider | [news/index.md](news/index.md) |
 | Contact | [contact/index.md](contact/index.md) |
