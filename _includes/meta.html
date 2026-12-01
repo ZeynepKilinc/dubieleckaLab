@@ -33,13 +33,9 @@
 {% assign description = description | xml_escape %}
 {% assign asset_version = site.time | date: "%s" %}
 
-{% assign png = "images/icon.png" | file_exists %}
-{% assign jpg = "images/icon.jpg" | file_exists %}
-{% assign icon = png | default: jpg | relative_url %}
-
-{% assign jpg = "images/share.jpg" | file_exists %}
-{% assign png = "images/share.png" | file_exists %}
-{% assign share = jpg | default: png | relative_url %}
+{% assign icon = "images/dubielecka-lab-icon.png" | absolute_url %}
+{% assign share = "images/dubielecka-lab-share.jpg" | absolute_url %}
+{% assign preview_title = title | default: "Dubielecka Lab Website" %}
 
 {% assign published = page.date | date_to_xmlschema %}
 {% assign updated = page.last_modified_at | date_to_xmlschema %}
@@ -52,17 +48,18 @@
 
 <link rel="icon" href="{{ icon }}?v={{ asset_version }}">
 
-<meta name="title" content="{{ title }}">
+<meta name="title" content="{{ preview_title }}">
 <meta name="description" content="{{ description }}">
 
-<meta property="og:title" content="{{ title }}">
+<meta property="og:title" content="{{ preview_title }}">
+<meta property="og:site_name" content="Dubielecka Lab Website">
 <meta property="og:site_title" content="{{ site.title | xml_escape }}">
 <meta property="og:description" content="{{ description }}">
 <meta property="og:url" content="{{ url }}">
 <meta property="og:image" content="{{ share }}?v={{ asset_version }}">
 <meta property="og:locale" content="en_US">
 
-<meta property="twitter:title" content="{{ title }}">
+<meta property="twitter:title" content="{{ preview_title }}">
 <meta property="twitter:description" content="{{ description }}">
 <meta property="twitter:url" content="{{ url }}">
 <meta property="twitter:card" content="summary_large_image">
