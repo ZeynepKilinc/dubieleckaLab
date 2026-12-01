@@ -243,3 +243,26 @@ main > section:nth-of-type(n):has(.home-research) {
 .research-area-grid .home-research-card:nth-child(1) img { object-position: center 65%; }
 .research-area-grid .home-research-card:nth-child(2) img { object-position: center; }
 .research-area-grid .home-research-card:nth-child(3) img { object-position: center 55%; }
+
+.home-research-card img.research-marrow-micrograph {
+  object-fit: contain;
+  background: #f5efea;
+}
+.research-micrograph-credit {
+  display: block;
+  margin-top: 6px;
+  font-size: .7rem;
+  line-height: 1.4;
+  color: #715e50;
+}
+
+.home-research .home-research-card > img {
+  border-radius: 6px;
+  transition: transform 350ms ease, box-shadow 350ms ease;
+}
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .home-research .home-research-card > img:hover {
+    transform: translateY(-4px) scale(1.025);
+    box-shadow: 0 12px 24px rgb(73 51 41 / 18%);
+  }
+}

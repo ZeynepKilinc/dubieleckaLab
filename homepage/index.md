@@ -6,7 +6,7 @@ permalink: /
   <h2 id="our-research">Our Research</h2>
   <div class="home-research-grid">
     <article class="home-research-card">
-      <img src="{{ 'images/marrow-he.webp' | relative_url }}" alt="Bone marrow tissue illustration">
+      <img class="research-marrow-micrograph" src="{{ 'images/research/bonal-2025-he-spleen-marrow.jpg' | relative_url }}" alt="H&amp;E-stained JAK2-mutant mouse spleen (left) and femur bone marrow (right), with original insets and scale bars, from Bonal et al., 2025, Figure 1H">
       <h3>Discovering the Effects of the Aging Bone Marrow Microenvironment</h3>
       <p>We investigate how age-related chronic inflammation changes the bone marrow microenvironment and affects the homeostasis and malignant transformation of hematopoietic stem cells. Placeholder our research 1</p>
       <a href="{{ '/projects/' | relative_url }}">Explore our research</a>

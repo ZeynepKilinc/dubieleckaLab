@@ -1,6 +1,6 @@
 ---
 name: John (Jack) Pulford
-image: images/members/john-jack-pulford.png
+image: images/members/john-jack-pulford.jpg
 description: PhD Student
 role: phd
 links:

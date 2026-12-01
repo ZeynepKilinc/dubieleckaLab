@@ -24,7 +24,7 @@ nav:
     <div class="lab-slider-track">
       <figure class="lab-slide"><img src="{{ '/images/news/michael-thesis-poster-1.jpg' | relative_url }}" alt="Michael presenting his thesis poster"></figure>
       <figure class="lab-slide"><img src="{{ '/images/news/coffee-break-with-lab-1.jpg' | relative_url }}" alt="Lab members gathering for a coffee break"></figure>
-      <figure class="lab-slide"><img src="{{ '/images/news/community-bakeoff-birthday-1.jpg' | relative_url }}" alt="Lab community bakeoff and birthday celebration"></figure>
+      <figure class="lab-slide"><img src="{{ '/images/news/makayla-thesis-defense.jpg' | relative_url }}" alt="Makayla Pardo presenting at her thesis defense"></figure>
     </div>
     <button class="lab-slider-arrow previous" type="button" aria-label="Previous highlight photo">‹</button>
     <button class="lab-slider-arrow next" type="button" aria-label="Next highlight photo">›</button>
